@@ -79,7 +79,7 @@ Estos recursos son apoyo para cursos de Redes Neuronales Artificiales. Desde el 
 
 La intensión inicial de TalleRNA fue mostrar varias redes aprendiendo al mismo tiempo, con variaciones de algún hiperparámetro. Luego derivó en cosas más sofisticadas.
 
-1. **BasicRNA**: Son 4 redes. Comienza con un perceptrón, moviendo parámetros a mano para que la red separa dos conjuntos de puntos, un parámetro a la vez, viendo moverse la frontera de decisión, se resuelve sin problemas. Luego una red mayor (2,4,1) con un problema más complejo, pero luego de varios intentos la solución está disponible. La tercera permite experimentar cambiando la función de activación por neurona y la cuarta simula el backpropagation.
+1. **BasicRNA**: Son 22 páginas en cinco bloques: RNA, CNN, RNN, ATTN y TRANSF. El primer bloque, de 4 páginas, comienza con un perceptrón, moviendo parámetros a mano para que la red separa dos conjuntos de puntos, un parámetro a la vez, viendo moverse la frontera de decisión, se resuelve sin problemas. Luego una red mayor (2,4,1) con un problema más complejo, pero luego de varios intentos la solución está disponible. La tercera permite experimentar cambiando la función de activación por neurona y la cuarta simula el backpropagation.
 2. **TalleRNA**: comparar redes pequeñas entrenando simultáneamente, variando un hiperparámetro.Agrega un modo experimental para variar dos a la vez.
 3. **TalleRNAmulti**: redes un poco más grandes, hasta (2,32,32,4) y problemas multiclase.Dropout incluido.
 4. **TalleCNN**: extiende la comparación controlada al dominio de imagen. Se puede controlar el tamaño del kernel y más hiperparámetros. Esto usa tensorflow, no p5js.
