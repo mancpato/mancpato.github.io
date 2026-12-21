@@ -12,7 +12,7 @@ Aquí cuento mis experiencias en la **ESCOM** y el **DASC**, mis dos centros de 
 - [Plaza y jefatura](#plaza-y-jefatura) Un camino recorrido rápido.
 - [ANIEI/CONAIC y CENEVAL](#anieiconaic-y-ceneval) Conociendo académicos ejemplares.
 
-**DASC** *1999-* Donde me jubilaré (supongo). Comenzó con grandes planes, hasta que un cáncer hizo de las suyas. Ya cumplí 27 años aquí, tiempo suficiente para equivocarme muchas veces y para ser testigo demasiado silencioso de la mala administración del **D**epartamento **A**ntidemocrático de **S**istemas **C**omputacionales. De esto hay mucho que decir, paciencia.
+**DASC** *1999-* Donde me jubilaré (supongo). Comenzó con grandes planes, hasta que un cáncer hizo de las suyas: el sandocarreñato. Ya cumplí 27 años aquí, tiempo suficiente para equivocarme muchas veces y para ser testigo demasiado silencioso de la mala administración del **D**epartamento **A**ntidemocrático de **S**istemas **C**omputacionales. De esto hay mucho que decir, paciencia.
 
 Por fortuna, la posibilidad de impartir cursos en los departamentos académicos de geología y pesquerías a significado aire fresco que me da más ánimos.
 - [Primer año](#primer-año) Las grandes ilusiones
@@ -22,6 +22,7 @@ Por fortuna, la posibilidad de impartir cursos en los departamentos académicos 
 - [Pandemia](#pandemia) Entre problemas y nuevas oportunidades.
 - [Taller para profesores de matemáticas](#TallerMate) Mi nueva trinchera, llena de satisfactores.
 - [Ingeniería en IA](#ing-ia) 
+- [Expulsado del reino](#Baneado)
 
 ---
 
@@ -125,10 +126,24 @@ La entrada principal de este tema está en la [sección de docencia](/docencia/#
 ### Ingeniería en IA {#ing-ia}
 <small style="color: #999;">Diciembre de 2025</small>
 
-Esta es sin duda ninguna, la mayor pifia e injusticia que he vivido en la UABCS. Por mis amigos de otras universidades, yo me enteraba de cómo habían licenciaturas en ciencias de datos o líneas terminales en IA en muchas carreras. En el DASC, desde hace años insistí cada semestre al jefe en turno que nos estábamos viendo lentos.
+Esta es sin duda ninguna, la mayor pifia e injusticia que he vivido en la UABCS. Por mis amigos de otras universidades, yo me enteraba de cómo abrían licenciaturas en ciencias de datos o líneas terminales en IA en muchas carreras. En el DASC, desde hace años insistí cada semestre al jefe en turno que nos estábamos viendo lentos.
 
 Para cuando solicité pasarme a dar cursos de matemáticas, yo ya había dado mas de 25 cursos relacionados con IA en 20 años de trabajo en el DASC. Eso era perfectamente acorde a mi formación en el posgrado.
 
 Fue a finales de 2025, cuando luego de un congreso de IA, me enteré de que el próximo año se ofrecería una Ingeniería en Inteligencia Artificial. Si eso era cierto, estaban próximos a meter la propuesta a Consejo General, lo que significaba que ya estaban terminando el proyecto. Su majestad Andrés me hizo a un lado de un proyecto que él no solo sabía que me interesaba tanto, sino que estaba perfectamente preparado para participar.
+
+{% include volver-seccion.html url="/vidapro/" %}
+
+
+### Expulsado del reino {#Baneado}
+<small style="color: #999;">Diciembre de 2026</small>
+
+El 13 de diciembre se publicó un artículo sobre la vida política de la UABCS en la página en Facebook llamada **Código Abierto**. Abordó varios temas de la UABCS, entre ellos uno referente al Departamento de Sistemas Computacionales, donde trabajo como tiempo completo desde hace 27 años. Ahí comenté que eran demasiados temas revueltos, que hacer crítica seria requería usar menos el hígado y más el cerebro. Por otra parte, a las mafias de la UABCS no se les debe dar la excusa de la 4T, ellos estarían con los mismos pleitos e intereses sin importar quién esté en el gobierno. Especialmente la pareja real que reina en el UABCS - Departamento Académico de Sistemas Computacionales desde hace 20 años. Ahí ni siquiera importa quién esté en la rectoría. 
+
+En ese comentario etiqueté al DASC (siglas del depto) y quitaron la etiqueta al poco tiempo. Comenzó entonces un juego de varios días en el que yo los reetiquetaba y ellos volvían a quitar la etiqueta. Ayer por la noche los etiqueté de nuevo y hoy por la mañana ya no estaba. Hoy ya no los pude etiquetar: ya no soy miembro de la página del departamento. No podré ver sus anuncios ni participar en esa comunidad.
+
+Es evidente que la pareja real no quiere que se difunda lo que Código Abierto publica, pues aspiran a la rectoría o al menos a negociar la secretaría académica. Por otra parte, eso no impide que yo pueda etiquetar páginas con mayor audiencia, como Difusión Cultural, Radio UABCS, Posgrado, DELE, SEP BCS o el mismo Gobierno del Estado, incluso pedir a mis contactos que compartan, lo que probablemente sería más perjudicial para sus fines reales que haber dejado quieta la liga desde el primer día. El asunto ya estaría olvidado.
+
+Así cierra el año para este plebeyo, proscrito en la página de su reino. 😏
 
 {% include volver-seccion.html url="/vidapro/" %}
