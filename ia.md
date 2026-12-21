@@ -5,12 +5,12 @@ permalink: /ia/
 nav_order: 1
 ---
 
-Notas y proyectos sobre IA (y temas afines). La pandemia fue un detonador importante, me dio tiempo de aprender nuevas tecnologías de redes neuronales y terminar muchos proyectos comenzados hacia años. El trabajo docente aterrizó bien, en mancuerna con mis colegas Margarita de Anda y Jaime Eudes, de la UABCS, aunque ahora veo un futuro incierto en el DASC.
+Notas y proyectos sobre IA (y temas afines). Comencé con IA en 1995, en el CINVESTAV: reconocimiento de patrones, procesamiento digital de imágenes, lógica difusa. En la UABCS fue más de redes neuronales y aprendizaje automático. La pandemia fue un detonador importante, me dio tiempo de aprender nuevas tecnologías de redes neuronales y terminar muchos proyectos comenzados hacia años. El trabajo docente aterrizó bien, en mancuerna con mis colegas Margarita de Anda y Jaime Eudes, de la UABCS, aunque ahora veo un futuro incierto en el DASC.
 
 <div style="border: 1px solid #ddd; border-radius: 8px; padding: 1.2em 1.5em; margin: 1.5em 0; background: rgba(127,127,127,0.05);">
-<strong style="font-size: 1.1em;">SuiteRNA</strong>
+<strong style="font-size: 1.3em;">SuiteRNA</strong>
 
-SuiteRNA Mi proyecto principal: herramientas interactivas para enseñar redes neuronales, en orden de dificultad. Van del perceptrón de tres parámetros, que se mueve a mano, hasta los mecanismos de atención, con ramas hacia arquitecturas especiales: Kolmogorov-Arnold, de eco y de impulsos. Cada una aísla un concepto y lo vuelve observable — con redes chicas, varias entrenan en paralelo variando un solo hiperparámetro; con las grandes, la comparación cambia de forma.
+Mi proyecto principal: herramientas interactivas para enseñar redes neuronales, en orden de dificultad. Van del perceptrón de tres parámetros, que se mueve a mano, hasta los mecanismos de atención, con ramas hacia arquitecturas especiales: Kolmogorov-Arnold, de eco y de impulsos. Cada una aísla un concepto y lo vuelve observable — con redes chicas, varias entrenan en paralelo variando un solo hiperparámetro; con las grandes, la comparación cambia de forma.
 
 <a href="/ia/suiterna/">Ir a SuiteRNA →</a>
 </div>

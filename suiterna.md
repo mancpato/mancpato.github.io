@@ -6,7 +6,9 @@ permalink: /ia/suiterna/
 
 <small style="color: #999;">Abril de 2026</small>
 
-**SuiteRNA** es un conjunto de herramientas interactivas de visualización de redes neuronales para la enseñanza, donde cada módulo aísla y hace observable en tiempo real un concepto central del aprendizaje profundo mediante comparación controlada de un enjambre de modelos: varias redes entrenan en paralelo mientras varía exactamente un hiperparámetro y todo lo demás queda fijo, de modo que el efecto se vuelve observable en tiempo real. Esa comparación controlada es la firma de la suite.
+**SuiteRNA** es un conjunto de herramientas interactivas de visualización de redes neuronales para la enseñanza, donde cada módulo aísla y hace observable en tiempo real un concepto central del aprendizaje mediante comparación controlada de varios modelos: las redes entrenan en paralelo mientras varía exactamente un hiperparámetro y todo lo demás queda fijo, de modo que el efecto se vuelve observable en tiempo real. Esa comparación controlada es la firma de la suite.
+
+Conforme las herramientas se hicieron más complejas, el apoyo de Claude (Anthropic) fue más necesario, especialmente al pasar de p5.js a python y usar **Dear PyGui**. Gemini y OpenAI se usaron como control adicional.
 
 ## Estado del proyecto
 
@@ -73,18 +75,26 @@ permalink: /ia/suiterna/
 
 ## Ruta de aprendizaje
 
-1. **BasicRNA**: mover parámetros a mano, uno a la vez, y ver qué le pasa a la frontera de decisión.
-2. **TalleRNA**: comparar redes chicas entrenando simultáneamente, variando un hiperparámetro.
-3. **TalleRNAmulti**: más capacidad y problemas multiclase.
-4. **TalleCNN**: extiende la comparación controlada al dominio de imagen.
+Estos recursos son apoyo para cursos de Redes Neuronales Artificiales. Desde el básico hasta redes avanzadas/especiales y tópicos más profundos. Ya hay un recurso fabuloso con el cuál no tiene sentido competir: [Playground de Tensorflow](https://playground.tensorflow.org/) que permite seleccionar problemas, editar una red y ajustar hiperparámetros para ver cómo aprende.
+
+La intensión inicial de TalleRNA fue mostrar varias redes aprendiendo al mismo tiempo, con variaciones de algún hiperparámetro. Luego derivó en cosas más sofisticadas.
+
+1. **BasicRNA**: Son 4 redes. Comienza con un perceptrón, moviendo parámetros a mano para que la red separa dos conjuntos de puntos, un parámetro a la vez, viendo moverse la frontera de decisión, se resuelve sin problemas. Luego una red mayor (2,4,1) con un problema más complejo, pero luego de varios intentos la solución está disponible. La tercera permite experimentar cambiando la función de activación por neurona y la cuarta simula el backpropagation.
+2. **TalleRNA**: comparar redes pequeñas entrenando simultáneamente, variando un hiperparámetro.Agrega un modo experimental para variar dos a la vez.
+3. **TalleRNAmulti**: redes un poco más grandes, hasta (2,32,32,4) y problemas multiclase.Dropout incluido.
+4. **TalleCNN**: extiende la comparación controlada al dominio de imagen. Se puede controlar el tamaño del kernel y más hiperparámetros. Esto usa tensorflow, no p5js.
 5. **TalleRNN**: extiende la comparación controlada al dominio de secuencia.
-6. **TalleAttn**: extiende la comparación controlada al mecanismo de atención.
+6. **TalleAttn**: extiende la comparación controlada al mecanismo de atención. Ya no compara redes, sólo entrena una.
 
 Las arquitecturas especiales (KAN, ESN, SNN) y TalleRNAslt son ramas laterales de exploración, no continuación de esta ruta.
 
+<!--
+
 ## Para docentes
 
-<!-- pendiente: redactar -->
+ pendiente: redactar 
+ 
+-->
 
 ---
 
