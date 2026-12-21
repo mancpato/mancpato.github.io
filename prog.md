@@ -8,6 +8,7 @@ nav_order: 2
 Notas, proyectos y temas afines. Así como escribo para organizar ideas, programar algoritmos también permite una comprensión más profunda de los métodos y sus detalles. La llegada de los LLM ha permitido que rescate mucho código que he escrito durante décadas, organizando mejor en repositorios de [github](https://github.com/mancpato) cuando creo que vale la pena.
 
 **Algunos proyectos**
+- [ReglaCalc](#reglacalc), *diciembre de 2026*. Regla de cálculo digital e interactiva, hecha en p5.js.
 - [GradienViz](#gradienviz), *febrero de 2026*. Visualizador de optimización por gradiente, con raíces en programación numérica. Entrada completa en la sección de IA.
 - [paranoia2](#paranoia2), *verano de 2026*. Un verificador de los tipos binarios de la norma IEEE 754 de 2019. 
 - [Lebesgue](#Lebesgue), *febrero/abril de 2026*. un comparador visual de las integrales de Riemann y Lebesgue.
@@ -27,6 +28,21 @@ Notas, proyectos y temas afines. Así como escribo para organizar ideas, program
 - [PAREIMM](#pareimm), *1992/1993*. Un esfuerzo conjunto de estudiantes de Pedro Flores Pérez
 - [MkTree](#mktree), *1993*. Un programa tipo caballo de batalla.
   
+---
+
+### ReglaCalc {#reglacalc}
+<small style="color: #999;">Diciembre de 2026</small>
+
+Regla de cálculo digital e interactiva. Una regla de cálculo multiplica sumando longitudes: cada número está dibujado a una distancia proporcional a su logaritmo, y deslizar una escala sobre otra suma esas distancias. Implementada en p5.js como un único archivo HTML autocontenido — no requiere instalación ni servidor.
+
+Tiene un modo básico y un modo avanzado de dos caras, zoom continuo, cursor con lupa y nonio, y una tabla de lectura con la operación de cada escala.
+
+Puede usarse directamente en [mancpato.github.io/ReglaCalc](https://mancpato.github.io/ReglaCalc/dist/regla-calculo.html), no requiere instalación.
+
+El repositorio se encuentra en [github.com/mancpato/ReglaCalc](https://github.com/mancpato/ReglaCalc).
+
+{% include volver-seccion.html url="/programacion/" %}
+
 ---
 
 ### GradienViz {#gradienviz}
