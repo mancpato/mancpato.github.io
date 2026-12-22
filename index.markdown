@@ -10,7 +10,7 @@ title: Inicio
      alt="Yo" 
      style="float: left; width: 180px; margin: 0 15px 5px 0; 
             border-radius: 4px; padding: 2px;">
-Soy Miguel Ángel (a) Pato Norzagaray Cosío (1970 - ), paceño (*pata salada*) y sudcaliforniano. Casado con la bella Irma, madre de mis dos hijos Miguel y Antonio. 
+Soy Miguel Ángel (a) *Pato* Norzagaray Cosío (1970 - ), paceño (*pata salada*) y sudcaliforniano. Casado con la bella Irma, madre de mis dos hijos Miguel y Antonio. 
 
 Estudié la licenciatura de matemáticas en la [UNISON](https://www.unison.mx/) y luego la maestría en ciencias en el [CINVESTAV](https://www.cinvestav.mx/), donde formalicé mis conocimientos de computación, especialmente en procesamiento digital de imágenes y reconocimiento de patrones (IA). Mis intereses actuales se mantienen en una intersección entre matemáticas, programación numérica, IA y entender las cosas a fondo para poder explicarlas bien. Más de un cuarto de siglo con matemáticas e IA.
 

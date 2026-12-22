@@ -43,14 +43,14 @@ Conforme las herramientas se hicieron más complejas, el apoyo de Claude (Anthro
     <tr>
       <td>TalleCNN</td>
       <td>PyTorch + Dear PyGui</td>
-      <td>En desarrollo</td>
-      <td>-</td>
+      <td>Disponible</td>
+      <td><a href="https://github.com/mancpato/TalleCNN">Repo</a></td>
     </tr>
     <tr>
       <td>TalleRNN</td>
       <td>PyTorch + Dear PyGui</td>
-      <td>En diseño</td>
-      <td>-</td>
+      <td>Disponible</td>
+      <td><a href="https://github.com/mancpato/TalleRNN">Repo</a></td>
     </tr>
     <tr>
       <td>TalleAttn</td>
@@ -82,7 +82,7 @@ La intensión inicial de TalleRNA fue mostrar varias redes aprendiendo al mismo 
 1. **BasicRNA**: Son 22 páginas en cinco bloques: RNA, CNN, RNN, ATTN y TRANSF. El primer bloque, de 4 páginas, comienza con un perceptrón, moviendo parámetros a mano para que la red separa dos conjuntos de puntos, un parámetro a la vez, viendo moverse la frontera de decisión, se resuelve sin problemas. Luego una red mayor (2,4,1) con un problema más complejo, pero luego de varios intentos la solución está disponible. La tercera permite experimentar cambiando la función de activación por neurona y la cuarta simula el backpropagation.
 2. **TalleRNA**: comparar redes pequeñas entrenando simultáneamente, variando un hiperparámetro.Agrega un modo experimental para variar dos a la vez.
 3. **TalleRNAmulti**: redes un poco más grandes, hasta (2,32,32,4) y problemas multiclase.Dropout incluido.
-4. **TalleCNN**: extiende la comparación controlada al dominio de imagen. Se puede controlar el tamaño del kernel y más hiperparámetros. Esto usa tensorflow, no p5js.
+4. **TalleCNN**: extiende la comparación controlada al dominio de imagen. Se puede controlar el tamaño del kernel y más hiperparámetros. Esto usa PyTorch, no p5js.
 5. **TalleRNN**: extiende la comparación controlada al dominio de secuencia.
 6. **TalleAttn**: extiende la comparación controlada al mecanismo de atención. Ya no compara redes, sólo entrena una.
 
@@ -99,7 +99,7 @@ Las arquitecturas especiales (KAN, ESN, SNN) y TalleRNAslt son ramas laterales d
 ---
 
 ### TalleCNN {#tallecnn}
-*(En desarrollo)*
+<a href="https://github.com/mancpato/TalleCNN">Repo</a>
 
 Visualizador de redes neuronales convolucionales entrenando sobre datos de imagen.
 Permite comparar enjambres de CNNs variando el tamaño del kernel, la profundidad,
@@ -111,7 +111,7 @@ filtro. Corre como aplicación nativa con Dear PyGui y PyTorch.
 ---
 
 ### TalleRNN {#tallernn}
-*(En diseño)*
+<a href="https://github.com/mancpato/TalleRNN">Repo</a>
 
 Visualizador de redes recurrentes (RNN y LSTM) entrenando sobre secuencias
 sintéticas. El objetivo es hacer observable el flujo de información a través del
