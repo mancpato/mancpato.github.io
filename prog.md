@@ -33,9 +33,9 @@ Notas, proyectos y temas afines. Así como escribo para organizar ideas, program
 ### ReglaCalc {#reglacalc}
 <small style="color: #999;">Diciembre de 2026</small>
 
-Regla de cálculo digital e interactiva. Una regla de cálculo multiplica sumando longitudes: cada número está dibujado a una distancia proporcional a su logaritmo, y deslizar una escala sobre otra suma esas distancias. Implementada en p5.js como un único archivo HTML autocontenido — no requiere instalación ni servidor.
+Regla de cálculo digital e interactiva. Una regla de cálculo multiplica sumando longitudes: cada número está dibujado a una distancia proporcional a su logaritmo y deslizar una escala sobre otra suma esas distancias. Implementada en p5.js como un único archivo HTML autocontenido, no requiere instalación ni servidor.
 
-Tiene un modo básico y un modo avanzado de dos caras, zoom continuo, cursor con lupa y nonio, y una tabla de lectura con la operación de cada escala.
+Tiene un modo básico y un modo avanzado de dos caras, zoom continuo, cursor con lupa y nonio, una tabla de lectura con la operación de cada escala.
 
 Puede usarse directamente en [mancpato.github.io/ReglaCalc](https://mancpato.github.io/ReglaCalc/dist/regla-calculo.html), no requiere instalación.
 
